@@ -1,0 +1,21 @@
+{
+  "name": "qoder-context-overlay",
+  "productName": "Qoder Context Overlay",
+  "version": "1.0.0",
+  "description": "Hover overlay for Qoder Desktop: context window, token breakdown, credits, and visible-chat tracking.",
+  "author": "SomNote",
+  "license": "MIT",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-packager . \"Qoder Context Overlay\" --platform=win32 --arch=x64 --out=dist --overwrite --prune --asar=false --icon=icon.ico --executable-name=QoderContextOverlay --app-version=1.0.0 --ignore=\"(^|/)(data|snapshots|dist)(/|$)\" --ignore=\"\\.bak$\" --ignore=\"(^|/)make-icon\\.js$\" --ignore=\"\\.lnk$\""
+  },
+  "dependencies": {
+    "koffi": "^3.3.8"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.0",
+    "electron": "^45.4.1"
+  }
+}

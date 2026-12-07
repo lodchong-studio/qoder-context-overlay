@@ -1,0 +1,11 @@
+node_modules/
+dist/
+data/
+snapshots/
+*.lnk
+*.log
+*.bak
+tmp-*
+HANDOFF.md
+.DS_Store
+Thumbs.db
