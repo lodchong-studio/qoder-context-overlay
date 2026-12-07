@@ -5,6 +5,10 @@
   "description": "Hover overlay for Qoder Desktop: context window, token breakdown, credits, and visible-chat tracking.",
   "author": "SomNote",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lodchong-studio/qoder-context-overlay.git"
+  },
   "main": "main.js",
   "private": true,
   "scripts": {
